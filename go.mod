@@ -1,11 +1,11 @@
 module github.com/ingitdb/dalgo2ingitdb
 
-go 1.26.0
+go 1.27.0
 
 toolchain go1.27.3
 
 require (
-	github.com/dal-go/dalgo v0.101.4
+	github.com/dal-go/dalgo v0.102.0
 	github.com/dal-go/record v0.1.5
 	github.com/gofrs/flock v0.13.1
 	github.com/ingitdb/ingitdb-go/ingitdb v0.10.6
@@ -16,7 +16,7 @@ require (
 
 require (
 	github.com/RoaringBitmap/roaring/v2 v2.30.0 // indirect
-	github.com/bits-and-blooms/bitset v1.24.6 // indirect
+	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect

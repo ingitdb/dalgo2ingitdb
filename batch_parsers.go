@@ -3,7 +3,7 @@ package dalgo2ingitdb
 import (
 	"bufio"
 	"encoding/csv"
-	"encoding/json"
+	json "encoding/json/v2"
 	"fmt"
 	"io"
 	"strings"
