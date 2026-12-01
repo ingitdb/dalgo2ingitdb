@@ -3,7 +3,8 @@ package dalgo2ingitdb
 import (
 	"bufio"
 	"encoding/csv"
-	"encoding/json"
+	jsonv1 "encoding/json"
+	json "encoding/json/v2"
 	"fmt"
 	"io"
 	"strings"
@@ -74,7 +75,7 @@ func ParseBatchJSONL(r io.Reader) ([]ParsedRecord, error) {
 			continue
 		}
 		var data map[string]any
-		err := json.Unmarshal(raw, &data)
+		err := json.Unmarshal(raw, &data, jsonv1.DefaultOptionsV1())
 		if err != nil {
 			return nil, fmt.Errorf("line %d: invalid JSON: %w", lineNo, err)
 		}
