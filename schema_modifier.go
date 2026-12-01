@@ -4,7 +4,8 @@ package dalgo2ingitdb
 
 import (
 	"context"
-	"encoding/json"
+	jsonv1 "encoding/json"
+	json "encoding/json/v2"
 	"errors"
 	"fmt"
 	"io/fs"
@@ -432,7 +433,7 @@ func buildIngitdbCollectionDef(c dbschema.CollectionDef) (*ingitdb.CollectionDef
 			default:
 				return nil, fmt.Errorf("field %q default literal has unsupported value type %T", f.Name, d.Value)
 			}
-			b, err := json.Marshal(d.Value)
+			b, err := json.Marshal(d.Value, jsonv1.DefaultOptionsV1())
 			if err != nil {
 				return nil, fmt.Errorf("field %q default: %w", f.Name, err)
 			}
@@ -475,11 +476,11 @@ func buildIngitdbCollectionDef(c dbschema.CollectionDef) (*ingitdb.CollectionDef
 		})
 	}
 	if c.SourceDefinition != nil {
-		b, _ := json.Marshal(c.SourceDefinition) // plain source metadata is JSON-safe
+		b, _ := json.Marshal(c.SourceDefinition, jsonv1.DefaultOptionsV1()) // plain source metadata is JSON-safe
 		source.SourceDefinitionJSON = string(b)
 	}
 	if len(c.SourceRights) > 0 {
-		b, _ := json.Marshal(c.SourceRights) // typed rights metadata is JSON-safe
+		b, _ := json.Marshal(c.SourceRights, jsonv1.DefaultOptionsV1()) // typed rights metadata is JSON-safe
 		source.SourceRightsJSON = string(b)
 	}
 	var pk []string
