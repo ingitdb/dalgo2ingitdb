@@ -33,6 +33,8 @@ github.com/ingitdb/ingitdb-go/ingitdb v0.11.1 h1:+GPNblwRv3ngW/VDVFEkqvmZUKjhGmd
 github.com/ingitdb/ingitdb-go/ingitdb v0.11.1/go.mod h1:oMOOM5ndfS+VLgDbA+oRCUMMzbvi/+tZ20PYSZPp2rY=
 github.com/ingitdb/ingitdb-go/ingitdb v0.11.3 h1:nR41h2HODF/tiNSRD+3nb4HIyrvs651qDQ2Dbb3ehVA=
 github.com/ingitdb/ingitdb-go/ingitdb v0.11.3/go.mod h1:DmkkXvzUlQs5sS5S2MLltE37CzcZ4vnN7NslApVEyWs=
+github.com/ingitdb/ingitdb-go/ingitdb v0.11.4 h1:DTuoh5rAGNixZc9RdVz6wuFgPSz2FFRti/LKGG+yses=
+github.com/ingitdb/ingitdb-go/ingitdb v0.11.4/go.mod h1:DmkkXvzUlQs5sS5S2MLltE37CzcZ4vnN7NslApVEyWs=
 github.com/ingr-io/ingr-go v0.0.2 h1:2AfFllqzCe2dCNtxIUo306oYzaZr//YzrVOHd0C73nI=
 github.com/ingr-io/ingr-go v0.0.2/go.mod h1:gb/dGW0qXziCq9iAIgk0yITyWY013w2bhdYiXO0RLuY=
 github.com/kr/pretty v0.3.1 h1:flRD4NNwYAUpkphVc1HcthR4KEIFJ65n8Mw5qdRn3LE=
