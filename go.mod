@@ -10,7 +10,7 @@ require (
 	github.com/gofrs/flock v0.13.2
 	github.com/ingitdb/ingitdb-go/ingitdb v0.11.3
 	github.com/ingr-io/ingr-go v0.0.2
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
